@@ -1,0 +1,110 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f7f7f7;
+}
+
+.container {
+  padding: 16px;
+}
+
+/* Assignment Card */
+
+.assignment-card {
+  background: white;
+  border: 1px solid $border-color;
+  padding: 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  }
+
+  &__title {
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  &__desc {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+  }
+
+  &__difficulty {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+}
+
+/* Difficulty Colors */
+
+.easy {
+  background: #d4edda;
+  color: #155724;
+}
+
+.medium {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.hard {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* SQL Editor */
+
+.editor {
+  margin-top: 20px;
+
+  &__textarea {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    border: 1px solid $border-color;
+  }
+
+  &__buttons {
+    margin-top: 10px;
+  }
+
+  button {
+    padding: 10px 16px;
+    margin-right: 10px;
+    background: $primary-color;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+}
+
+/* Result Box */
+
+.result-box {
+  margin-top: 20px;
+  background: white;
+  padding: 12px;
+  border: 1px solid $border-color;
+}
+
+/* Back Button */
+
+.back-btn {
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
